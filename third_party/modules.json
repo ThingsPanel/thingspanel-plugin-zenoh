@@ -37,7 +37,8 @@
     "module": "github.com/thingspanel/device-connector-sdk-go",
     "version": "v1.1.0",
     "license_material": [],
-    "status": "MISSING-LICENSE-MATERIAL"
+    "status": "MAINTAINER_CONFIRMED_APACHE2_POLICY; v1.1.0_ARCHIVE_LICENSE_FILE_ABSENT",
+    "note": "SDK ownership and Apache-2.0 selection confirmed by maintainers; licensing commit handled separately, no tag/archive rewrite"
   },
   {
     "module": "golang.org/x/crypto",
