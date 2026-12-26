@@ -1,4 +1,4 @@
-module github.com/ThingsPanel/thingspanel-connector-kit/connectors/zenoh
+module github.com/ThingsPanel/thingspanel-plugin-zenoh
 
 go 1.22
 
