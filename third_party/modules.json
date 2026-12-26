@@ -42,8 +42,17 @@
   {
     "module": "golang.org/x/crypto",
     "version": "v0.25.0",
-    "license_material": [],
-    "status": "MISSING-LICENSE-MATERIAL"
+    "license_material": [
+      {
+        "file": "licenses/golang.org/x/crypto@v0.25.0/LICENSE",
+        "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+      },
+      {
+        "file": "licenses/golang.org/x/crypto@v0.25.0/PATENTS",
+        "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc"
+      }
+    ],
+    "status": "material-preserved-not-legal-clearance"
   },
   {
     "module": "golang.org/x/net",
@@ -78,19 +87,46 @@
   {
     "module": "golang.org/x/sys",
     "version": "v0.22.0",
-    "license_material": [],
-    "status": "MISSING-LICENSE-MATERIAL"
+    "license_material": [
+      {
+        "file": "licenses/golang.org/x/sys@v0.22.0/LICENSE",
+        "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+      },
+      {
+        "file": "licenses/golang.org/x/sys@v0.22.0/PATENTS",
+        "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc"
+      }
+    ],
+    "status": "material-preserved-not-legal-clearance"
   },
   {
     "module": "golang.org/x/term",
     "version": "v0.22.0",
-    "license_material": [],
-    "status": "MISSING-LICENSE-MATERIAL"
+    "license_material": [
+      {
+        "file": "licenses/golang.org/x/term@v0.22.0/LICENSE",
+        "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+      },
+      {
+        "file": "licenses/golang.org/x/term@v0.22.0/PATENTS",
+        "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc"
+      }
+    ],
+    "status": "material-preserved-not-legal-clearance"
   },
   {
     "module": "golang.org/x/text",
     "version": "v0.16.0",
-    "license_material": [],
-    "status": "MISSING-LICENSE-MATERIAL"
+    "license_material": [
+      {
+        "file": "licenses/golang.org/x/text@v0.16.0/LICENSE",
+        "sha256": "2d36597f7117c38b006835ae7f537487207d8ec407aa9d9980794b2030cbc067"
+      },
+      {
+        "file": "licenses/golang.org/x/text@v0.16.0/PATENTS",
+        "sha256": "96f408bfae65bf137fc2525d3ecb030271c50c1e90799f87abf8846d8dd505cc"
+      }
+    ],
+    "status": "material-preserved-not-legal-clearance"
   }
 ]
